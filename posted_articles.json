@@ -1,10 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/": "2026-11-12T22:05:29.929903",
-  "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/": "2026-11-12T22:05:30.500176",
-  "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/": "2026-11-12T22:05:31.090007",
-  "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/": "2026-11-12T22:05:31.859120",
-  "https://www.bleepingcomputer.com/news/security/new-worm-like-sckit-malware-targets-msps-in-screenconnect-attacks/": "2026-11-13T03:12:41.903173",
-  "https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials/": "2026-11-13T03:12:42.310354",
   "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/": "2026-11-13T11:55:22.385574",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates/": "2026-11-13T11:55:22.911773",
   "https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/": "2026-11-13T11:55:23.529120",
@@ -255,5 +249,6 @@
   "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": "2026-12-12T02:12:49.925486",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": "2026-12-12T02:12:50.350563",
   "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": "2026-12-12T17:48:26.141695",
-  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": "2026-12-12T17:48:26.497819"
+  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": "2026-12-12T17:48:26.497819",
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": "2026-12-13T07:21:28.046327"
 }
