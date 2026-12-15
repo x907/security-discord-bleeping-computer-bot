@@ -1,6 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/": "2026-11-14T19:46:01.227262",
-  "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/": "2026-11-14T19:46:03.910358",
   "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/": "2026-11-15T19:35:47.688119",
   "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/": "2026-11-15T19:35:48.352292",
   "https://www.bleepingcomputer.com/news/security/7-tips-for-complying-with-cjis-password-and-mfa-requirements/": "2026-11-16T15:03:25.808954",
@@ -246,5 +244,16 @@
   "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/": "2026-12-13T23:31:36.983719",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/": "2026-12-14T12:53:39.469829",
   "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/": "2026-12-14T12:53:40.270588",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": "2026-12-14T12:53:40.715680"
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/": "2026-12-14T12:53:40.715680",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/": "2026-12-15T10:36:07.767167",
+  "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": "2026-12-15T10:36:08.470957",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/": "2026-12-15T10:36:09.093326",
+  "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": "2026-12-15T10:36:09.766002",
+  "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": "2026-12-15T10:36:10.877768",
+  "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": "2026-12-15T10:36:11.599476",
+  "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": "2026-12-15T10:36:12.179437",
+  "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": "2026-12-15T10:36:12.791463",
+  "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/": "2026-12-15T10:36:13.605593",
+  "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/": "2026-12-15T10:36:14.395153",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/": "2026-12-15T10:36:14.994381"
 }
