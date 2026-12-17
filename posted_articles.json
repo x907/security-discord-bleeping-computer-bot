@@ -1,9 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/": "2026-11-17T17:26:18.138099",
-  "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/": "2026-11-17T17:26:18.605379",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/": "2026-11-17T17:26:19.199716",
-  "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/": "2026-11-17T17:26:19.682414",
-  "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/": "2026-11-17T17:26:20.178293",
   "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/": "2026-11-18T00:40:00.399964",
   "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/": "2026-11-18T00:40:00.966462",
   "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/": "2026-11-18T00:40:01.583604",
@@ -268,5 +263,8 @@
   "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/": "2026-12-17T17:06:04.785466",
   "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/": "2026-12-17T17:06:05.371408",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/": "2026-12-17T17:06:06.011736",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": "2026-12-17T17:06:06.814458"
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": "2026-12-17T17:06:06.814458",
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": "2026-12-17T21:51:15.914549",
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": "2026-12-17T21:51:16.360699",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": "2026-12-17T21:51:16.923417"
 }
