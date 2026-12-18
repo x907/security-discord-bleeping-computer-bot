@@ -1,10 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/": "2026-11-18T00:40:00.399964",
-  "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/": "2026-11-18T00:40:00.966462",
-  "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/": "2026-11-18T00:40:01.583604",
-  "https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/": "2026-11-18T00:40:02.356056",
-  "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/": "2026-11-18T00:40:02.982291",
-  "https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/": "2026-11-18T00:40:03.579474",
   "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/": "2026-11-18T17:51:01.374549",
   "https://www.bleepingcomputer.com/news/security/from-deepfakes-to-helpdesk-impersonation-why-stronger-verification-matters/": "2026-11-18T17:51:02.013738",
   "https://www.bleepingcomputer.com/news/security/dizigom-illegal-streaming-service-with-21m-monthly-visits-shuts-down/": "2026-11-18T17:51:02.724887",
@@ -266,5 +260,9 @@
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": "2026-12-17T17:06:06.814458",
   "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": "2026-12-17T21:51:15.914549",
   "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": "2026-12-17T21:51:16.360699",
-  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": "2026-12-17T21:51:16.923417"
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/": "2026-12-17T21:51:16.923417",
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": "2026-12-18T14:45:03.964203",
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": "2026-12-18T14:45:05.141530",
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": "2026-12-18T14:45:05.738066",
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": "2026-12-18T14:45:06.470704"
 }
