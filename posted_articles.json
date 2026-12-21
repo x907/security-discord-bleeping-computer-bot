@@ -1,7 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/": "2026-11-21T14:30:48.514574",
-  "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/": "2026-11-21T20:47:16.402079",
-  "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/": "2026-11-21T20:47:16.814340",
   "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/": "2026-11-22T00:59:33.160108",
   "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/": "2026-11-22T16:01:15.799607",
   "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/": "2026-11-22T16:01:16.490287",
@@ -246,5 +243,11 @@
   "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": "2026-12-19T15:42:33.320971",
   "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": "2026-12-19T19:34:28.328475",
   "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": "2026-12-21T04:26:59.781412",
-  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": "2026-12-21T12:40:50.571672"
+  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": "2026-12-21T12:40:50.571672",
+  "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/": "2026-12-21T21:29:09.046201",
+  "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/": "2026-12-21T21:29:09.740219",
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": "2026-12-21T21:29:10.377481",
+  "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/": "2026-12-21T21:29:11.263868",
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": "2026-12-21T21:29:11.818312",
+  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": "2026-12-21T21:29:12.420317"
 }
