@@ -1,16 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": "2026-12-01T23:30:40.722218",
-  "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": "2026-12-01T23:30:41.187713",
-  "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": "2026-12-01T23:30:41.548553",
-  "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": "2026-12-01T23:30:42.324569",
-  "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": "2026-12-01T23:30:42.850140",
-  "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": "2026-12-01T23:30:43.302807",
-  "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": "2026-12-01T23:30:43.807507",
-  "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": "2026-12-01T23:30:44.207617",
-  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": "2026-12-01T23:30:44.678211",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": "2026-12-01T23:30:45.130272",
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": "2026-12-01T23:30:45.621845",
-  "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": "2026-12-01T23:30:46.004620",
   "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/": "2026-12-02T20:31:06.149997",
   "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/": "2026-12-02T20:31:07.162214",
   "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/": "2026-12-02T20:31:07.704283",
@@ -243,5 +231,6 @@
   "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": "2026-12-31T10:18:00.834143",
   "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": "2026-12-31T18:27:26.012828",
   "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": "2026-12-31T18:27:26.491956",
-  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2026-12-31T18:27:26.999898"
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": "2026-12-31T18:27:26.999898",
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": "2027-01-01T00:02:37.930400"
 }
